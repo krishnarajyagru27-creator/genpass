@@ -1,11 +1,17 @@
+[![CI](https://github.com/krishnarajyagru27-creator/genpass/actions/workflows/ci.yml/badge.svg)](https://github.com/krishnarajyagru27-creator/genpass/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+
 # genpass
 
-A small, secure password and passphrase generator for the command line.
+A small, secure password and passphrase generator for the command line — stdlib only, no dependencies.
+
+**Latest release:** [v1.0.0](https://github.com/krishnarajyagru27-creator/genpass/releases/latest)
 
 ## Features
 
 - Generate random passwords with configurable length and character sets
-- Generate memorable passphrases
+- Generate memorable passphrases from a 592-word list (no repeated words)
 - Avoid ambiguous characters (like `O`, `0`, `l`, `1`)
 - Generate multiple secrets at once
 - No external runtime dependencies (Python stdlib only)
@@ -59,7 +65,7 @@ genpass --passphrase
 Generate a 5-word passphrase with capitalization and a number:
 
 ```bash
-genpass --passphrase -w 5 --capitalize --include-number
+genpass --passphrase -w 6 --capitalize --include-number
 ```
 
 ## Options
@@ -73,7 +79,7 @@ genpass --passphrase -w 5 --capitalize --include-number
 --no-symbols          Exclude symbols
 --avoid-ambiguous     Avoid ambiguous characters
 --passphrase          Generate a word-based passphrase
--w, --words           Number of words for passphrase mode (default: 4)
+-w, --words           Number of words for passphrase mode (default: 6)
 -s, --separator       Separator for passphrase mode (default: '-')
 --capitalize          Capitalize each passphrase word
 --include-number      Add a two-digit number to one passphrase word
@@ -91,3 +97,10 @@ pytest
 ## License
 
 MIT
+
+## Made with
+
+- Python 3 `secrets` (cryptographically secure randomness)
+- Standard library only — zero runtime dependencies
+- Tested with `pytest` + GitHub Actions CI
+- MIT License

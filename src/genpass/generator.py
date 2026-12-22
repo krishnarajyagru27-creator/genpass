@@ -7,20 +7,80 @@ AMBIGUOUS = set("O0Il1|`'\"")
 DEFAULT_SYMBOLS = "!@#$%^&*()-_=+[]{}:,.?/"
 
 WORD_LIST = [
-    "amber", "anchor", "apple", "apron", "atlas", "bacon", "badge", "baker",
-    "beacon", "berry", "bison", "blaze", "bloom", "brave", "brick", "brisk",
-    "brook", "cabin", "candy", "cedar", "charm", "chess", "cider", "civic",
-    "cliff", "cloud", "comet", "coral", "crane", "crisp", "crown", "daisy",
-    "delta", "dune", "eagle", "ember", "fable", "falcon", "ferry", "flint",
-    "flora", "forge", "frost", "gale", "globe", "grain", "grove", "harbor",
-    "hazel", "honey", "ivory", "jolly", "juniper", "karma", "keystone", "knoll",
-    "lemon", "linen", "lotus", "lunar", "maple", "marble", "meadow", "mirth",
-    "moss", "noble", "north", "ocean", "olive", "onyx", "orbit", "otter",
-    "panda", "pebble", "petal", "piano", "pixel", "plum", "prairie", "prism",
-    "quartz", "quill", "raven", "ridge", "river", "robin", "sable", "sage",
-    "solar", "spruce", "stone", "sunny", "tango", "thistle", "tiger", "topaz",
-    "trail", "umber", "vale", "velvet", "vista", "walnut", "whale", "willow",
-    "wren", "yonder", "zephyr",
+    "acorn", "adobe", "agate", "almond", "arpan", "arrow", "aspen", "auburn",
+    "badger", "bagel", "ballad", "banjo", "basalt", "basil", "basket", "batch",
+    "bazaar", "beaver", "beech", "bell", "birch", "blackbird", "blanket", "blossom",
+    "bluebird", "bobcat", "bolt", "bonnet", "book", "boot", "boulder", "bounty",
+    "boxwood", "bramble", "brandy", "breze", "bridge", "bronze", "bubble", "bucket",
+    "buffalo", "buggy", "bulb", "bullfinch", "bumble", "bundle", "burrow", "bushel",
+    "butter", "button", "cabana", "cactus", "camera", "campfire", "candle", "canvas",
+    "canyon", "cascade", "castle", "catkin", "cattle", "celery", "cellar", "chalk",
+    "chariot", "chestnut", "chickadee", "chimney", "chocolate", "chunk", "cinder", "cinnamon",
+    "circus", "citron", "clover", "clutch", "cobalt", "cobweb", "cocoa", "cockpit",
+    "coconut", "codling", "collar", "compass", "copper", "corbie", "cotton", "coupe",
+    "cove", "cradle", "crater", "cricket", "crocus", "crochet", "crumble", "crumb",
+    "cupboard", "curlew", "custom", "cyclone", "daffodil", "damson", "dancer", "dapple",
+    "daybreak", "deacon", "dewdrop", "diadem", "dipper", "disco", "dock", "doctor",
+    "dogwood", "domino", "doorway", "dowel", "dragon", "drift", "drum", "duckling",
+    "dusk", "echo", "edelweiss", "elder", "elm", "elixir", "emerald", "engine",
+    "espresso", "evening", "evergreen", "exchange", "eyebrow", "fabric", "falconry", "feather",
+    "fennel", "fern", "festival", "fiddle", "field", "figurine", "firefly", "fjord",
+    "flamingo", "flask", "flax", "flock", "flour", "flute", "foil", "forest",
+    "fountain", "foxglove", "freckle", "fret", "frigate", "frog", "frontier", "fudge",
+    "gadget", "gazelle", "gecko", "gelato", "gemstone", "ginger", "giraffe", "glacier",
+    "glimmer", "goblet", "goggles", "goldfinch", "gooseberry", "gorge", "grackle", "granite",
+    "grape", "grasshopper", "gravity", "grebe", "grenade", "guitar", "gull", "gumdrop",
+    "habitat", "hammock", "hamper", "handkerchief", "happiness", "harbor", "harvest", "hazelnut",
+    "hearth", "hedgehog", "heliotrope", "heron", "hickory", "hilltop", "hobbit", "hollow",
+    "holly", "homestead", "horizon", "hornet", "hound", "hummingbird", "hurdle", "husk",
+    "icicle", "igloo", "indigo", "inkwell", "island", "ivy", "jackal", "jacket",
+    "jaguar", "jasmine", "jellybean", "jigsaw", "journey", "jubilee", "jug", "jungle",
+    "juniper", "kayak", "kettle", "kingfisher", "kitten", "knapsack", "knight", "knot",
+    "koala", "ladder", "lagoon", "lamp", "lantern", "larch", "lark", "latch",
+    "lavender", "lawyer", "leaflet", "leather", "lemming", "leopard", "liberty", "lilac",
+    "limestone", "linnet", "lion", "lizard", "lobster", "locust", "loom", "loon",
+    "lotus", "lumber", "lupine", "lynx", "macaw", "magnet", "magnolia", "mahogany",
+    "mallard", "mallow", "manatee", "mandolin", "mango", "manor", "maple", "marigold",
+    "marmot", "marsh", "marten", "mask", "mason", "mast", "matinee", "meadowlark",
+    "melody", "melon", "mercury", "mermaid", "mesa", "meteor", "midnight", "millet",
+    "millstone", "mimosa", "minnow", "mint", "mirror", "mistletoe", "monarch", "mongoose",
+    "moonshine", "moorhen", "morning", "mortar", "mosaic", "moss", "mulberry", "mule",
+    "mushroom", "muskrat", "naphthalene", "nectar", "needle", "nest", "nettle", "newspaper",
+    "nightjar", "nomad", "noodle", "notebook", "nutmeg", "oasis", "obelisk", "ocean",
+    "ocelot", "octopus", "olive", "onion", "onyx", "opal", "orange", "orchard",
+    "orchid", "oriole", "osprey", "otter", "owl", "oxide", "oyster", "paddle",
+    "palace", "palm", "panther", "paper", "paradise", "parakeet", "parchment", "parlor",
+    "parsnip", "partridge", "pastel", "pastry", "patch", "peacock", "peanut", "pear",
+    "peat", "pebble", "pecan", "pelican", "pepper", "persimmon", "petunia", "pheasant",
+    "phoenix", "piano", "picnic", "pigeon", "pilgrim", "pinecone", "pistachio", "plaster",
+    "platypus", "plum", "plume", "pocket", "polar", "polka", "pomegranate", "poncho",
+    "pond", "poplar", "poppy", "porcelain", "porcupine", "postcard", "pottery", "prairie",
+    "pretzel", "prism", "privet", "puffin", "pumpkin", "puppet", "quail", "quarry",
+    "quartz", "quiche", "quill", "quilt", "radish", "rainbow", "raisin", "ramble",
+    "raspberry", "rattlesnake", "raven", "ravine", "rebec", "redwood", "reef", "reindeer",
+    "relic", "rhinoceros", "rhubarb", "ribbon", "ridge", "river", "robin", "rocket",
+    "rodent", "rooftop", "rosemary", "rosewood", "rowboat", "rubber", "ruby", "rugby",
+    "saddle", "saffron", "sage", "sailboat", "salmon", "sandal", "sapphire", "sardine",
+    "satchel", "scarecrow", "scarlet", "schooner", "scooter", "screwdriver", "seagull", "seashell",
+    "sequoia", "shadow", "shamrock", "shanghai", "shovel", "shrimp", "sienna", "silver",
+    "skylark", "slate", "sleeve", "sloth", "smoke", "snapdragon", "snowdrop", "snowflake",
+    "socks", "soda", "sofa", "songbird", "sorghum", "sparrow", "spatula", "speckle",
+    "spider", "spinach", "spindle", "spire", "spruce", "squirrel", "starfish", "starling",
+    "stave", "steam", "steel", "stethoscope", "stone", "stork", "storm", "strawberry",
+    "studio", "sturgeon", "sugar", "summit", "sunbeam", "sunflower", "sunrise", "sunset",
+    "swallow", "swan", "sweater", "sycamore", "syrup", "tabby", "tablet", "tadpole",
+    "taffy", "tango", "tapestry", "tapioca", "tarantula", "teacup", "teapot", "teddy",
+    "tequila", "terracotta", "thistle", "thunder", "thyme", "tiger", "timber", "toad",
+    "toast", "toddler", "tomato", "topaz", "tornado", "tortoise", "totem", "tourmaline",
+    "toucan", "tower", "trailer", "trail", "trolley", "trophy", "trout", "truffle",
+    "trumpet", "tulip", "tuna", "tundra", "turbine", "turkey", "turquoise", "turtle",
+    "twilight", "umbrella", "umber", "unicorn", "universe", "vale", "valley", "vanilla",
+    "velvet", "verbena", "vermilion", "vessel", "violet", "violin", "viper", "vista",
+    "volcano", "waffle", "walnut", "walrus", "wander", "warbler", "wardrobe", "wasabi",
+    "waterfall", "watermelon", "weasel", "weather", "weaver", "webcam", "whippet", "whistle",
+    "whale", "wicker", "widow", "willow", "window", "windmill", "wing", "winter",
+    "wolf", "wombat", "woodpecker", "wool", "wren", "yacht", "yarrow", "yearling",
+    "yodel", "yogurt", "yonder", "zebra", "zenith", "zephyr", "zinnia", "zipper",
 ]
 
 
@@ -93,7 +153,10 @@ def generate_password(
     for pool in pools:
         password_chars.append(secrets.choice(pool))
 
-    charset = "".join(pools)
+    charset = build_charset(
+        use_upper=use_upper, use_lower=use_lower, use_digits=use_digits,
+        use_symbols=use_symbols, avoid_ambiguous=avoid_ambiguous, symbols=symbols,
+    )
     if len(charset) < 2:
         raise ValueError("Character set is too small to generate a secure password.")
 
@@ -109,7 +172,7 @@ def generate_password(
 
 
 def generate_passphrase(
-    words: int = 4,
+    words: int = 6,
     *,
     separator: str = "-",
     capitalize: bool = False,
@@ -117,10 +180,13 @@ def generate_passphrase(
 ) -> str:
     if words < 2:
         raise ValueError("Passphrase must contain at least 2 words.")
-    if not WORD_LIST:
-        raise ValueError("Word list is empty.")
+    if words > len(WORD_LIST):
+        raise ValueError(f"Cannot pick more than {len(WORD_LIST)} unique words.")
+    if not separator:
+        raise ValueError("Separator cannot be empty.")
 
-    chosen = [secrets.choice(WORD_LIST) for _ in range(words)]
+    rng = secrets.SystemRandom()
+    chosen = rng.sample(WORD_LIST, words)
     if capitalize:
         chosen = [w.capitalize() for w in chosen]
     if include_number:

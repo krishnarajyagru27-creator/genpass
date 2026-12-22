@@ -64,3 +64,20 @@ def test_passphrase_include_number():
 def test_passphrase_min_words():
     with pytest.raises(ValueError):
         generate_passphrase(words=1)
+
+
+def test_passphrase_words_are_unique():
+    for _ in range(30):
+        words = generate_passphrase(words=6).split("-")
+        assert len(set(words)) == 6
+
+
+def test_passphrase_rejects_empty_separator():
+    with pytest.raises(ValueError):
+        generate_passphrase(separator="")
+
+
+def test_word_list_is_large_and_unique():
+    from genpass.generator import WORD_LIST
+    assert len(WORD_LIST) == len(set(WORD_LIST))
+    assert len(WORD_LIST) >= 500

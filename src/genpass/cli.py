@@ -47,8 +47,8 @@ def build_parser() -> argparse.ArgumentParser:
         "-w",
         "--words",
         type=int,
-        default=4,
-        help="number of words for passphrase mode (default: 4)",
+        default=6,
+        help="number of words for passphrase mode (default: 6)",
     )
     parser.add_argument(
         "-s",
