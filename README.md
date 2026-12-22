@@ -17,7 +17,7 @@ A small, secure password and passphrase generator for the command line.
 ## Install (from source)
 
 ```bash
-git clone https://github.com/<your-username>/genpass.git
+git clone https://github.com/krishnarajyagru27-creator/genpass.git
 cd genpass
 python -m venv .venv
 source .venv/bin/activate
